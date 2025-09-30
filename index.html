@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Online Curriculum Vitae</title>
+    <!-- Link to the custom CSS file. Ensure styles.css is in the same folder! -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation (Fixed at top) -->
+    <header class="header">
+        <div class="container nav-content">
+            <div class="logo">Your Name</div>
+            <nav class="nav">
+                <a href="#summary">Summary</a>
+                <a href="#experience" class="hidden-mobile">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#education" class="hidden-mobile">Education</a>
+                <a href="#contact" class="cta">Get in Touch</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container">
+
+        <!-- PROFILE & SUMMARY SECTION -->
+        <section id="summary">
+            <div class="profile-content">
+                <div class="initials">JD</div>
+                <div>
+                    <h1>Jane Doe</h1>
+                    <p class="job-title">Role / Title, e.g., Senior Frontend Developer</p>
+                </div>
+            </div>
+            
+            <p class="summary-text">
+                A highly motivated and results-driven professional with 8+ years of experience in Software Engineering. Proven ability to lead cross-functional teams, deliver impactful projects on time, and master new technologies quickly. Seeking a challenging role to leverage my expertise in scalable architecture and modern web technologies to drive product innovation.
+            </p>
+
+            <div class="contact-info">
+                <div>
+                    <!-- Icon for Email (SVG) -->
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    <span>hello@example.com</span>
+                </div>
+                <div>
+                    <!-- Icon for GitHub (SVG) -->
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    <a href="https://github.com/your-username" target="_blank">github.com/your-username</a>
+                </div>
+                <div>
+                    <!-- Icon for Location (SVG) -->
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    <span>City, Country</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience">
+            <h3>Professional Experience</h3>
+
+            <!-- Job 1 -->
+            <div class="job-entry">
+                <div class="job-header">
+                    <h4 class="job-title-main">Lead Software Engineer</h4>
+                    <p class="job-date">Jan 2020 – Present</p>
+                </div>
+                <p class="company-name">Tech Innovators Inc. | San Francisco, CA</p>
+                <ul>
+                    <li>Led a team of 5 engineers in the design and deployment of a new microservice architecture, improving system scalability by $40\%$.</li>
+                    <li>Reduced database query latency by $25\%$ by optimizing complex SQL queries and implementing caching strategies.</li>
+                    <li>Mentored junior team members, fostering a collaborative environment and improving team velocity by $15\%$.</li>
+                </ul>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="job-entry">
+                <div class="job-header">
+                    <h4 class="job-title-main">Junior Web Developer</h4>
+                    <p class="job-date">May 2018 – Dec 2019</p>
+                </div>
+                <p class="company-name">Creative Solutions Agency | New York, NY</p>
+                <ul>
+                    <li>Developed responsive front-end interfaces using HTML5, CSS3, and JavaScript for $10+$ client websites.</li>
+                    <li>Collaborated with design team to ensure pixel-perfect implementation of UI/UX concepts.</li>
+                    <li>Assisted in debugging and deploying features using Git for version control.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills">
+            <h3>Skills & Expertise</h3>
+            <div class="skills-group">
+                <h4>Frontend & Languages</h4>
+                <div class="skills-list">
+                    <span class="skill-tag tag-primary">JavaScript</span>
+                    <span class="skill-tag tag-primary">HTML5 / CSS3</span>
+                    <span class="skill-tag tag-primary">React</span>
+                    <span class="skill-tag tag-primary">Vue.js</span>
+                    <span class="skill-tag tag-primary">Sass/Less</span>
+                </div>
+            </div>
+
+            <div class="skills-group">
+                <h4>Backend & Databases</h4>
+                <div class="skills-list">
+                    <span class="skill-tag tag-secondary">Node.js</span>
+                    <span class="skill-tag tag-secondary">Python (Django)</span>
+                    <span class="skill-tag tag-secondary">PostgreSQL</span>
+                    <span class="skill-tag tag-secondary">MongoDB</span>
+                </div>
+            </div>
+
+            <div class="skills-group">
+                <h4>Tools & Platforms</h4>
+                <div class="skills-list">
+                    <span class="skill-tag tag-neutral">Git / GitHub</span>
+                    <span class="skill-tag tag-neutral">Docker / Kubernetes</span>
+                    <span class="skill-tag tag-neutral">AWS</span>
+                    <span class="skill-tag tag-neutral">Jira</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section id="education">
+            <h3>Education</h3>
+            <div class="job-entry">
+                <div class="job-header">
+                    <h4 class="job-title-main">Master of Science in Computer Science</h4>
+                    <p class="job-date">2016 – 2018</p>
+                </div>
+                <p class="company-name">University of Technology, City</p>
+                <p>Thesis: Advanced Deep Learning Architectures</p>
+            </div>
+        </section>
+        
+        <!-- CONTACT & CTA SECTION -->
+        <section id="contact" class="cta-section">
+            <div class="cta-box">
+                <h3>Let's Connect!</h3>
+                <p>I'm always open to new opportunities and collaborations. Feel free to reach out.</p>
+                <a href="mailto:hello@example.com" class="cta-button">Email Me Directly</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Your Name. All rights reserved. | Hosted via a custom web server.</p>
+    </footer>
+
+</body>
+</html>
